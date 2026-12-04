@@ -6,11 +6,9 @@ Senior Java backend and DevOps engineer near Berlin, with 7 years of building an
 
 I build my side projects with AI coding agents. I focus on the features and don't review the code. These projects solve problems from my own daily life, so I don't hold them to the standards I apply at work. Frankly, I don't think code review is as necessary as it used to be.
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**Lanes**](https://github.com/codingsemen/lanes) | Software KVM for your home network. Your other PCs and Macs open as windows on your monitors, with sound, clipboard, mic and camera. No cloud, no account. | Rust, QUIC |
-| [**LANPARTY**](https://github.com/codingsemen/lanparty) | Games for LAN parties. Every PC shares its games and downloads the others' at full LAN speed over BitTorrent. No server, no install. | Go, TypeScript |
-| [**Humble Helper**](https://github.com/codingsemen/humble-helper) | Firefox and Chrome extension that shows which Humble Bundle games you already own on Steam. [On Firefox Add-ons](https://addons.mozilla.org/firefox/addon/humble-helper/). | JavaScript |
+<a href="https://github.com/codingsemen/lanes"><img src="assets/lanes.png" alt="Lanes: a software KVM for your home network" width="100%"></a>
+<a href="https://github.com/codingsemen/lanparty"><img src="assets/lanparty.png" alt="LANPARTY: games for LAN parties" width="49%"></a>
+<a href="https://github.com/codingsemen/humble-helper"><img src="assets/humble.png" alt="Humble Helper: see which Humble Bundle games you already own on Steam" width="49%"></a>
 
 ### Stack
 
@@ -19,7 +17,9 @@ I build my side projects with AI coding agents. I focus on the features and don'
 **Observability:** OpenTelemetry, Prometheus, Grafana<br>
 **AI engineering:** AWS Bedrock, promptfoo, Claude Code, Codex
 
-4× AWS certified (Solutions Architect, Developer, AI Practitioner, Cloud Practitioner) · Oracle Certified Java SE 8
+### Certifications
+
+<img src="assets/certs.png" alt="AWS Solutions Architect Associate, AWS Developer Associate, AWS AI Practitioner, AWS Cloud Practitioner, Oracle Certified Associate Java SE 8" width="100%">
 
 ### Contact
 
